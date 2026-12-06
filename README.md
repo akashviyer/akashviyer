@@ -12,7 +12,8 @@ class DataScientist:
         self.name = "Akash Iyer"
         self.school = "UC Berkeley"
         self.graduated = "December 2024"
-        self.languages_spoken = ["English", "Python", "SQL", "R"]
+        self.company = "Accenture"
+        self.languages_spoken = ["Python", "SQL"]
 
     def greet(self):
         print("Thanks for dropping by, make sure to check out my work!")
