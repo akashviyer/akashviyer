@@ -41,7 +41,7 @@ me.greet()
 
 ## 🗂️ Project Work
 
-1. **[📖 Bookmark]** <br> *Fullstack Social Book Review Mobile App*
+1. **[📖 Bookmark](https://github.com/akashviyer/bookmark)** <br> *Fullstack Social Book Review Mobile App*
 2. **[💫 Asteroid Classification](https://github.com/akashviyer/asteroid-classification)** <br> *End-to-end Machine Learning Project*
 3. **[❓ Question Sincerity Classification](https://github.com/akashviyer/text-sincerity-classification)** <br> *State-of-the-art NLP Using BERT*
 4. **[🏥 Measles Immunization And Electricity](https://drive.google.com/file/d/1RkPU-Cs-4UpboFid0m3Xof0fDws-6sXt/view)** <br> *Statistical Analysis Using R*
